@@ -1,6 +1,5 @@
 langchain
 langchain-core
-langchain-community
 langchain-text-splitters
 langgraph
 langsmith
