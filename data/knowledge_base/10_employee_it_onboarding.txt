@@ -1,0 +1,22 @@
+NovaRetail IT Knowledge Base — New Employee IT Onboarding
+Document ID: NR-IT-010
+Version: 1.0
+Owner: IT Service Management
+Audience: New employees and hiring managers
+Last reviewed: 2026-12-01
+Classification: Synthetic internal documentation for demonstration only
+
+ACCOUNT AND DEVICE
+The hiring manager submits an IT onboarding request at least five business days before a new employee's start date. The request identifies the employee's role, office, approved applications and expected access needs. IT prepares a managed laptop and creates the corporate account after the required approvals are received.
+
+FIRST SIGN-IN
+The new employee follows the approved account activation process provided through the organization's onboarding channel. Set a password that complies with NR-IT-002. Enroll multifactor authentication following NR-IT-003. Confirm that the managed laptop reports compliance before requesting remote access.
+
+ESSENTIAL SERVICES
+Verify access to corporate email and Microsoft Teams. Open Company Software Center to install approved applications. Employees working remotely should request the company VPN profile and follow NR-IT-001. Office-based employees should use the managed NovaRetail-Staff wireless profile where available.
+
+ACCESS CONTROL
+Access to business applications is granted according to job responsibilities and manager approval. New employees should not use a colleague's account or request shared personal credentials. Privileged access requires a separate approval workflow and is not included automatically in onboarding.
+
+ONBOARDING SUPPORT
+If a required application or account is missing, create an Employee Onboarding ticket through the Service Desk portal with the employee's role, affected service and onboarding reference. Do not share temporary credentials in the ticket. Managers should update onboarding requests when an employee changes roles so that access remains appropriate.

@@ -1,0 +1,22 @@
+NovaRetail IT Knowledge Base — Network Connectivity Runbook
+Document ID: NR-IT-006
+Version: 1.0
+Owner: Network Operations
+Audience: All employees
+Last reviewed: 2026-12-01
+Classification: Synthetic internal documentation for demonstration only
+
+OFFICE WI-FI
+Employees should connect managed laptops to the corporate wireless profile NovaRetail-Staff. It is preconfigured on compliant company devices. NovaRetail-Guest is intended for visitors and personal devices; it does not provide access to internal applications. If the staff network is unavailable, confirm that Wi-Fi is enabled, airplane mode is off, and the laptop is within coverage. Do not manually configure a static IP address or change DNS settings to bypass corporate controls.
+
+NO INTERNET CONNECTION
+Test whether multiple approved websites are unavailable. Disconnect and reconnect to the corporate wireless profile once. Restart the device if the problem persists and verify whether other colleagues in the same area are affected. For an Ethernet connection, check the approved cable and docking station. If public websites work but an internal system does not, check whether the correct network or approved VPN connection is required.
+
+SLOW NETWORK CONNECTION
+Check whether a large authorized file transfer or approved software update is running. When practical, switch from Wi-Fi to an approved wired connection. Do not install network scanning tools or alter wireless infrastructure. Submit a ticket if the problem continues across multiple approved networks.
+
+OUTAGE REPORTING
+When several employees in the same office cannot access the corporate network, create a Network — Site Connectivity incident and specify the office, floor or department, affected services, and approximate start time. Network Operations will determine the actual incident priority. Do not include internal topology, credentials or unapproved network captures in the ticket.
+
+REMOTE ACCESS
+Employees working outside company offices should use an approved internet connection and follow NR-IT-001 to connect to the corporate VPN when an internal service requires it.
