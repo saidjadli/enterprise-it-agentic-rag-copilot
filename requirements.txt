@@ -21,3 +21,6 @@ pydantic
 
 ipykernel
 ipywidgets
+
+fastapi
+uvicorn[standard]
