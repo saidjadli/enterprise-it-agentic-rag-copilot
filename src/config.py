@@ -3,6 +3,9 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+MAX_RETRIES = 1
+GRAPH_RECURSION_LIMIT = 20
+
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
