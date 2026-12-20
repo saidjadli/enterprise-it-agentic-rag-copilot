@@ -6,6 +6,15 @@ from dotenv import load_dotenv
 MAX_RETRIES = 1
 GRAPH_RECURSION_LIMIT = 20
 
+# LangSmith 
+LANGSMITH_TRACING = (
+    os.getenv("LANGSMITH_TRACING", "false").lower() == "true"
+)
+
+LANGSMITH_PROJECT = os.getenv(
+    "LANGSMITH_PROJECT",
+    "enterprise-it-agentic-rag-copilot"
+)
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent

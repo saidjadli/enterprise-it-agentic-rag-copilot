@@ -1,7 +1,7 @@
 from functools import lru_cache
 
 from langgraph.graph import StateGraph, START, END
-
+from langchain_core.runnables import RunnableConfig
 from src.config import GRAPH_RECURSION_LIMIT
 
 from src.agents.state import AgentState
@@ -99,7 +99,11 @@ def get_agentic_rag_graph():
     return workflow.compile()
 
 
-def run_agent(question: str) -> dict:
+def run_agent(
+    question: str,
+    *,
+    config: RunnableConfig | None = None
+) -> dict:
     """Execute the Agentic RAG workflow."""
 
     question = question.strip()
@@ -109,9 +113,12 @@ def run_agent(question: str) -> dict:
 
     graph = get_agentic_rag_graph()
 
+    run_config: RunnableConfig = {
+        **(config or {}),
+        "recursion_limit": GRAPH_RECURSION_LIMIT
+    }
+
     return graph.invoke(
         {"question": question},
-        config={
-            "recursion_limit": GRAPH_RECURSION_LIMIT
-        }
+        config=run_config
     )
